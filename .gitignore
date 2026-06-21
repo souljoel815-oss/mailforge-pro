@@ -1,0 +1,39 @@
+# === Secrets & credentials (NEVER commit) ===
+.env
+.env.*
+*.ini
+config.ini
+config.json
+smtp_accounts.json
+*secret*
+*credential*
+*.key
+*.pem
+
+# === Data (contacts / campaigns are sensitive PII) ===
+db/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.pdf
+*.log
+exports/
+
+# === Python ===
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+!samples/
+!docs/
+!docs/screenshots/
